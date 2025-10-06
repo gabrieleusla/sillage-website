@@ -152,7 +152,7 @@ const handleScroll = debounce(() => {
 window.addEventListener('scroll', handleScroll);
 
 // WhatsApp number - IMPORTANT: Replace with actual number
-const WHATSAPP_NUMBER = '5541999999999'; // Format: Country code + DDD + Number (no spaces or special chars)
+const WHATSAPP_NUMBER = '5541996832716'; // Format: Country code + DDD + Number (no spaces or special chars)
 
 // Update all WhatsApp links with the correct number
 document.addEventListener('DOMContentLoaded', () => {
